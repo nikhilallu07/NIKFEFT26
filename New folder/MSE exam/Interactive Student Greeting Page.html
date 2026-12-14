@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Greeting</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      margin: 40px;
+    }
+
+    .container {
+      width: 300px;
+      border: 1px solid #000000;
+      padding: 20px;
+    }
+
+    input, select, button {
+      width: 100%;
+      padding: 6px;
+      margin: 8px 0 14px 0;
+      border: 1px solid #000000;
+      box-sizing: border-box;
+    }
+
+    button {
+      background-color: #000000;
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    p {
+      padding: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h3>Student Greeting</h3>
+
+    <label>Student Name:</label>
+    <input type="text" id="name" placeholder="Enter name">
+
+    <label>Course:</label>
+    <select id="course">
+      <option value="MCA">MCA</option>
+      <option value="MSc">MSc</option>
+    </select>
+
+    <button onclick="showMessage()">Submit</button>
+
+    <p id="output"></p>
+  </div>
+
+  <script>
+    function showMessage() {
+      var name = document.getElementById("name").value;
+      var course = document.getElementById("course").value;
+      var output = document.getElementById("output");
+
+      output.innerHTML = "Welcome " + name + "! Course Selected: " + course;
+      output.style.color = "blue";
+      output.style.backgroundColor = "yellow";
+    }
+  </script>
+
+</body>
+</html>

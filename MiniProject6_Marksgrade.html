@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marks Grading System</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: black;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            width: 350px;
+            margin: auto;
+            padding: 25px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px 25px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #444;
+        }
+
+        #result {
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid black;
+            display: none;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Student Marks Grading System</h2>
+        <hr>
+
+        <input type="text" id="name"
+               placeholder="Enter Student Name">
+
+        <input type="number" id="m1"
+               placeholder="Subject 1 Marks">
+
+        <input type="number" id="m2"
+               placeholder="Subject 2 Marks">
+
+        <input type="number" id="m3"
+               placeholder="Subject 3 Marks">
+
+        <input type="number" id="m4"
+               placeholder="Subject 4 Marks">
+
+        <input type="number" id="m5"
+               placeholder="Subject 5 Marks">
+
+        <button onclick="calculateGrade()">
+            Calculate Grade
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script>
+
+        function calculateGrade() {
+
+            let name = document.getElementById("name").value;
+
+            let m1 = document.getElementById("m1").value;
+            let m2 = document.getElementById("m2").value;
+            let m3 = document.getElementById("m3").value;
+            let m4 = document.getElementById("m4").value;
+            let m5 = document.getElementById("m5").value;
+
+            if (name.trim() == "" || m1 == "" ||
+                m2 == "" || m3 == "" ||
+                m4 == "" || m5 == "") {
+
+                alert("Please fill all the fields!");
+                return;
+            }
+
+            let marks = [
+                Number(m1), Number(m2), Number(m3),
+                Number(m4), Number(m5)
+            ];
+
+            if (marks.some(mark => mark < 0 || mark > 100)) {
+                alert("Enter marks between 0 and 100!");
+                return;
+            }
+
+            let total = marks.reduce((sum, mark) => sum + mark, 0);
+
+            let percentage = total / 5;
+
+            let grade;
+
+            if (marks.some(mark => mark < 35)) {
+                grade = "Fail";
+            }
+            else if (percentage >= 90) {
+                grade = "A+";
+            }
+            else if (percentage >= 80) {
+                grade = "A";
+            }
+            else if (percentage >= 70) {
+                grade = "B";
+            }
+            else if (percentage >= 60) {
+                grade = "C";
+            }
+            else if (percentage >= 50) {
+                grade = "D";
+            }
+            else {
+                grade = "E";
+            }
+
+            let status = grade == "Fail" ? "Failed" : "Passed";
+
+            let result = document.getElementById("result");
+
+            result.style.display = "block";
+
+            result.innerHTML =
+                "<h3>Student Result</h3>" +
+                "Name: " + name + "<br>" +
+                "Total Marks: " + total + " / 500<br>" +
+                "Percentage: " + percentage.toFixed(2) + "%<br>" +
+                "Grade: " + grade + "<br>" +
+                "Result: " + status;
+
+        }
+
+    </script>
+
+</body>
+</html>

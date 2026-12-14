@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Royal Chess Game Pad</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #171326, #352044);
+            color: #f5d58b;
+            text-align: center;
+        }
+
+        header {
+            padding: 25px;
+        }
+
+        h1 {
+            font-size: 35px;
+            color: #f5d58b;
+            letter-spacing: 3px;
+            margin-bottom: 8px;
+        }
+
+        p {
+            color: #d6c4df;
+            letter-spacing: 1px;
+        }
+
+        .chessboard {
+            display: grid;
+            grid-template-columns: repeat(8, 65px);
+            grid-template-rows: repeat(8, 65px);
+            width: 520px;
+            margin: 30px auto;
+            border: 8px solid #c49a4a;
+            border-radius: 8px;
+            box-shadow: 0 0 25px #c49a4a;
+            overflow: hidden;
+        }
+
+        .square {
+            width: 65px;
+            height: 65px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 43px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .light {
+            background-color: #eadfc9;
+        }
+
+        .dark {
+            background-color: #49345e;
+        }
+
+        .square:hover {
+            background-color: #d9ae62;
+            transform: scale(1.04);
+        }
+
+        .black-piece {
+            color: #c28b2c;
+            text-shadow: 1px 2px 3px #352044;
+        }
+
+        .white-piece {
+            color: #fffaf0;
+            text-shadow: 1px 2px 3px #49345e;
+        }
+
+        footer {
+            color: #d6c4df;
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 560px) {
+            .chessboard {
+                grid-template-columns: repeat(8, 11vw);
+                grid-template-rows: repeat(8, 11vw);
+                width: 88vw;
+            }
+
+            .square {
+                width: 11vw;
+                height: 11vw;
+                font-size: 7vw;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ROYAL CHESS</h1>
+        <p>MINI PROJECT - 04</p>
+        <p>Think Smart. Play Royal.</p>
+    </header>
+
+    <div class="chessboard">
+
+        <!-- First Row -->
+        <div class="square dark black-piece">♜</div>
+        <div class="square light black-piece">♞</div>
+        <div class="square dark black-piece">♝</div>
+        <div class="square light black-piece">♛</div>
+        <div class="square dark black-piece">♚</div>
+        <div class="square light black-piece">♝</div>
+        <div class="square dark black-piece">♞</div>
+        <div class="square light black-piece">♜</div>
+
+        <!-- Second Row -->
+        <div class="square light black-piece">♟</div>
+        <div class="square dark black-piece">♟</div>
+        <div class="square light black-piece">♟</div>
+        <div class="square dark black-piece">♟</div>
+        <div class="square light black-piece">♟</div>
+        <div class="square dark black-piece">♟</div>
+        <div class="square light black-piece">♟</div>
+        <div class="square dark black-piece">♟</div>
+
+        <!-- Third Row -->
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+
+        <!-- Fourth Row -->
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+
+        <!-- Fifth Row -->
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+
+        <!-- Sixth Row -->
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+
+        <!-- Seventh Row -->
+        <div class="square dark white-piece">♙</div>
+        <div class="square light white-piece">♙</div>
+        <div class="square dark white-piece">♙</div>
+        <div class="square light white-piece">♙</div>
+        <div class="square dark white-piece">♙</div>
+        <div class="square light white-piece">♙</div>
+        <div class="square dark white-piece">♙</div>
+        <div class="square light white-piece">♙</div>
+
+        <!-- Eighth Row -->
+        <div class="square light white-piece">♖</div>
+        <div class="square dark white-piece">♘</div>
+        <div class="square light white-piece">♗</div>
+        <div class="square dark white-piece">♕</div>
+        <div class="square light white-piece">♔</div>
+        <div class="square dark white-piece">♗</div>
+        <div class="square light white-piece">♘</div>
+        <div class="square dark white-piece">♖</div>
+
+    </div>
+
+    <footer>
+        <p>ROYAL CHESS | Designed with HTML & CSS</p>
+        <p>Alliance University - MCA</p>
+    </footer>
+
+</body>
+</html>

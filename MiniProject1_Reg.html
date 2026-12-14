@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            width: 400px;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: blue;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 15px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button[type="reset"] {
+            background-color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Student Registration Form</h2>
+
+        <form>
+
+            <label>Student Registration ID</label>
+            <input type="number" placeholder="Enter Registration ID" required>
+
+            <label>Student Name</label>
+            <input type="text" placeholder="Enter Student Name" required>
+
+            <label>Student Phone Number</label>
+            <input type="tel" placeholder="Enter Phone Number" required>
+      
+            <label>Student Gender</label>
+            <select required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+
+            <label>Student Department</label>
+            <select required>
+                <option value="">Select Department</option>
+                <option>Computer Science</option>
+                <option>Management</option>
+                <option>Commerce</option>
+            </select>
+
+            <label>Student Course</label>
+            <select required>
+                <option value="">Select Course</option>
+                <option>MCA</option>
+                <option>MBA</option>
+                <option>BCA</option>
+            </select>
+
+            <label>Student Subject</label>
+            <input type="text" placeholder="Enter Subject">
+
+            <label>Student Address</label>
+            <textarea placeholder="Enter Address" rows="3"></textarea>
+
+            <label>Student Resume</label>
+            <input type="file">
+
+            <label>Student Password</label>
+            <input type="password" placeholder="Enter Password" required>
+
+            <label>Student Feedback</label>
+            <textarea placeholder="Enter Feedback" rows="3"></textarea>
+
+            <button type="submit">Submit</button>
+
+            <button type="reset">Reset</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

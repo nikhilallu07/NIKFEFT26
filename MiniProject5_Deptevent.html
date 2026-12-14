@@ -1,0 +1,545 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alliance University - Cultural Fest</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f4e9;
+            color: #333;
+        }
+
+        /* HEADER */
+
+        header {
+            background-color: #123c32;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header img {
+            width: 250px;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #e6c77b;
+            font-size: 18px;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            background-color: #c6a45b;
+            text-align: center;
+            padding: 18px;
+        }
+
+        nav a {
+            color: #123c32;
+            text-decoration: none;
+            margin: 18px;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        /* SECTIONS */
+
+        section {
+            padding: 50px 25px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #123c32;
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+
+        h3 {
+            color: #a27d32;
+            margin-bottom: 15px;
+        }
+
+        section p {
+            line-height: 1.7;
+        }
+
+        /* HOME */
+
+        #home {
+            background-color: #eee8d8;
+        }
+
+        #home p {
+            margin-bottom: 12px;
+        }
+
+        /* REGISTRATION FORM */
+
+        form {
+            width: 380px;
+            max-width: 100%;
+            background-color: white;
+            padding: 30px;
+            margin: 30px auto 0;
+            border: 1px solid #d8c99e;
+            border-top: 5px solid #c6a45b;
+            border-radius: 10px;
+            text-align: left;
+            box-shadow: 0 4px 12px #00000015;
+        }
+
+        label {
+            font-weight: bold;
+            color: #123c32;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 7px;
+            margin-bottom: 18px;
+            border: 1px solid #cfcfcf;
+            border-radius: 5px;
+        }
+
+        input:focus, select:focus {
+            outline: 2px solid #c6a45b;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            background-color: #123c32;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #c6a45b;
+            color: #123c32;
+        }
+
+        /* EVENTS GRID */
+
+        .events {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            width: 85%;
+            margin: auto;
+        }
+
+        .event {
+            background-color: white;
+            padding: 30px 20px;
+            border-radius: 10px;
+            border-bottom: 4px solid #c6a45b;
+            box-shadow: 0 3px 10px #00000012;
+            transition: 0.3s;
+        }
+
+        .event:hover {
+            transform: translateY(-8px);
+            background-color: #eee8d8;
+        }
+
+        .event span {
+            font-size: 55px;
+        }
+
+        .event p {
+            margin-top: 8px;
+        }
+
+        /* VENUE */
+
+        #venue {
+            background-color: #eee8d8;
+        }
+
+        iframe {
+            width: 80%;
+            height: 350px;
+            margin-top: 20px;
+            border: 3px solid #c6a45b;
+            border-radius: 10px;
+        }
+
+        /* GUESTS */
+
+        .guest {
+            background-color: white;
+            width: 65%;
+            padding: 35px;
+            margin: auto;
+            border-radius: 10px;
+            border-left: 5px solid #c6a45b;
+            box-shadow: 0 3px 10px #00000012;
+        }
+
+        .guest h3 {
+            margin-top: 20px;
+        }
+
+        .guest a {
+            color: #a27d32;
+            font-weight: bold;
+        }
+
+        /* AWARDS */
+
+        .awards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            width: 85%;
+            margin: auto;
+        }
+
+        .prize {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            border-top: 4px solid #c6a45b;
+            box-shadow: 0 3px 10px #00000012;
+        }
+
+        .prize span {
+            font-size: 50px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #123c32;
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+            line-height: 2;
+        }
+
+        footer h2 {
+            color: #e6c77b;
+        }
+
+        footer a {
+            color: #e6c77b;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .events, .awards {
+                grid-template-columns: 1fr;
+                width: 95%;
+            }
+
+            .guest {
+                width: 95%;
+            }
+
+            iframe {
+                width: 95%;
+            }
+
+            header h1 {
+                font-size: 23px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <img src="https://www.alliance.edu.in/au-events/alliance-nova/assets/images/logo/logo-light.webp"
+             alt="Alliance University">
+
+        <h1>Department of Computer Applications</h1>
+
+        <p>MCA & BCA Cultural Fest 2026</p>
+
+    </header>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#venue">Venue</a>
+        <a href="#guests">Guests</a>
+        <a href="#awards">Awards</a>
+
+    </nav>
+
+    <!-- HOME AND REGISTRATION -->
+
+    <section id="home">
+
+        <h2>Welcome to Cultural Fest 2026</h2>
+
+        <p>Organized by the Department of Computer
+           Applications, Alliance University.</p>
+
+        <p>A platform for MCA and BCA students to showcase
+           their talents in Music, Dance and Arts.</p>
+
+        <p>Join us to celebrate creativity, talent and
+           cultural diversity.</p>
+
+        <h2>Student Registration</h2>
+
+        <form onsubmit="alert('Registration submitted successfully!'); return false;">
+
+            <label>Student Name:</label>
+            <input type="text" name="name" placeholder="Enter your name" required>
+
+            <label>Register Number:</label>
+            <input type="text" name="regno" placeholder="Enter register number" required>
+
+            <label>Email Address:</label>
+            <input type="email" name="email" placeholder="Enter email address" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" placeholder="Enter phone number" required>
+
+            <label>Course:</label>
+            <select name="course" required>
+                <option value="">Select Course</option>
+                <option>MCA</option>
+                <option>BCA</option>
+            </select>
+
+            <label>Select Event:</label>
+            <select name="event" required>
+                <option value="">Select Event</option>
+                <option>Music</option>
+                <option>Dance</option>
+                <option>Arts</option>
+            </select>
+
+            <button type="submit">Register Now</button>
+
+        </form>
+
+    </section>
+
+    <!-- EVENTS -->
+
+    <section id="events">
+
+        <h2>Our Events</h2>
+
+        <div class="events">
+
+            <div class="event">
+
+                <span>🎵</span>
+
+                <h3>Music</h3>
+
+                <p>Showcase your singing and musical talents
+                   through solo and group performances.</p>
+
+                <p>Group Singing</p>
+                <p>Solo Singing</p>
+                <p>Instrumental Music</p>
+
+            </div>
+
+            <div class="event">
+
+                <span>💃</span>
+
+                <h3>Dance</h3>
+
+                <p>Express your creativity and energy
+                   through dance performances.</p>
+
+                <p>Group Dance</p>
+                <p>Solo Dance</p>
+                <p>Freestyle Dance</p>
+
+            </div>
+
+            <div class="event">
+
+                <span>🎨</span>
+
+                <h3>Arts</h3>
+
+                <p>Showcase your imagination and artistic
+                   skills through creative artwork.</p>
+
+                <p>Painting</p>
+                <p>Sketching</p>
+                <p>Poster Making</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- VENUE -->
+
+    <section id="venue">
+
+        <h2>Event Venue</h2>
+
+        <h3>Alliance University - Central Campus</h3>
+
+        <p>Chikkahagade Cross, Chandapura - Anekal Main Road,</p>
+
+        <p>Bengaluru, Karnataka - 562106.</p>
+
+        <iframe
+            src="https://maps.google.com/maps?q=Alliance%20University%20Central%20Campus%20Anekal&t=&z=15&output=embed">
+        </iframe>
+
+    </section>
+
+    <!-- GUESTS -->
+
+    <section id="guests">
+
+        <h2>Our Guests</h2>
+
+        <div class="guest">
+
+            <h3>Head of the Department</h3>
+
+            <p>Department of Computer Applications</p>
+
+            <p>Alliance University</p>
+
+            <a href="https://www.alliance.edu.in/department/computer-applications/"
+               target="_blank">
+                View Department and Faculty Details
+            </a>
+
+            <h3>Chief Guest</h3>
+
+            <p>Special Guest for Cultural Fest 2026</p>
+
+            <h3>Event Judges</h3>
+
+            <p>Faculty members and cultural professionals.</p>
+
+        </div>
+
+    </section>
+
+    <!-- AWARDS -->
+
+    <section id="awards">
+
+        <h2>Awards and Prizes</h2>
+
+        <div class="awards">
+
+            <div class="prize">
+
+                <span>🥇</span>
+
+                <h3>First Prize</h3>
+
+                <p>Gold Medal</p>
+
+                <p>Trophy and Certificate</p>
+
+            </div>
+
+            <div class="prize">
+
+                <span>🥈</span>
+
+                <h3>Second Prize</h3>
+
+                <p>Silver Medal</p>
+
+                <p>Certificate of Achievement</p>
+
+            </div>
+
+            <div class="prize">
+
+                <span>🥉</span>
+
+                <h3>Third Prize</h3>
+
+                <p>Bronze Medal</p>
+
+                <p>Certificate of Achievement</p>
+
+            </div>
+
+        </div>
+
+        <p>Participation certificates for all participants.</p>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Alliance University</h2>
+
+        <p>Department of Computer Applications</p>
+
+        <p>MCA & BCA Cultural Fest 2026</p>
+
+        <p>Bengaluru, Karnataka, India</p>
+
+        <a href="https://www.alliance.edu.in/"
+           target="_blank">
+            Official University Website
+        </a>
+
+        <p>© 2026 Alliance University - Department Event</p>
+
+    </footer>
+
+</body>
+</html>
